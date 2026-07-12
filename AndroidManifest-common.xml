@@ -24,7 +24,7 @@
 
     <!--
     The manifest defines the common entries that should be present in any derivative of Launcher3.
-    The components should generally not require any changes.
+    The components should generally not require any changes
 
     Rest of the components are defined in AndroidManifest.xml which is merged with this manifest
     at compile time. Note that the components defined in AndroidManifest.xml are also required,
